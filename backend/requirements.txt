@@ -3,6 +3,7 @@ uvicorn
 PyPDF2
 google-genai
 chromadb
+groq
 streamlit
 python-dotenv
 python-multipart
